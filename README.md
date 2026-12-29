@@ -1,8 +1,22 @@
+![Bangla Jingle Studio — a Bengali vocalist and ukulele player](assets/cover.jpg)
+
 # Bangla Jingle Studio
 
 Bangla Jingle Studio is a Codex skill for Bengali advertising jingles, male and female duets, ElevenLabs Music prompts and pop-art video storyboards.
 
 Turn a Bengali script into a timed commercial with conversational Bangladeshi vocals, an acoustic hook and a sung chorus. The [Softway Travels example](references/softway.md) pairs a 60-second lyric sheet with shot directions for a vertical 4:5 ad.
+
+## Hear the arrangement
+
+[Listen to the voices](assets/Vocals.mp3) · [Listen to the instrumental](assets/Music.mp3)
+
+These 14-second clips come from the same passage of the IFIC Bank reference ad. Listen for the switch from conversation to singing around seven seconds in. The two parts were separated digitally, so faint overlap remains.
+
+## See how the shots change
+
+![Screenshots of the IFIC reference showing alternating speakers, Bengali speech bubbles and shared chorus panels](assets/panels.jpg)
+
+Read left to right, one frame every two seconds. The questions and replies alternate between close-ups. Both characters appear together when the chorus starts. For a travel ad, replace the savings illustrations with destination postcards and luggage.
 
 ## Install in Codex
 

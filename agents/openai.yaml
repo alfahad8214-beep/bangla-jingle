@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bangla Jingle Studio"
+  short_description: "Compose Bengali ad duets and plan pop-art visuals"
+  default_prompt: "Use $bangla-jingle to turn my lyrics into a Bengali commercial duet and a synchronized pop-art storyboard."
